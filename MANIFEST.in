@@ -1,0 +1,16 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include CONTRIBUTING.md
+include ACKNOWLEDGEMENTS.md
+include THIRD_PARTY_NOTICES.md
+include DISCLAIMER.md
+include pyproject.toml
+graft docs
+graft examples
+graft tests
+graft src
+global-exclude *.py[cod] __pycache__ .DS_Store
+prune build
+prune out
+prune .github

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace2route"
+version = "0.1.0"
+description = "把真实跑步轨迹整理成可复现、严格贴合路网的路线：路网缝合、点位标定、顺序推断、GPS 轨迹合成与硬校验"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "trace2route contributors" }]
+keywords = ["osm", "gpx", "running", "route", "simulation", "geodesy"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.scripts]
+t2r = "trace2route.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
